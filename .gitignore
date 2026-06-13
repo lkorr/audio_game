@@ -1,0 +1,10 @@
+# CMake build trees
+build/
+
+# Generated artifacts
+render_test.wav
+*.bmp
+*.png
+
+# Local Claude Code settings
+.claude/settings.local.json
